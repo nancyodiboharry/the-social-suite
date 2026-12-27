@@ -1,31 +1,63 @@
 # The Social Suite Client Portal
 
-A beginner-friendly front-end prototype for a client portal for The Social Suite.
+A client management and collaboration portal being developed for The Social Suite, a digital marketing and virtual support agency.
 
-## Current status
+## About the Project
 
-This is a visual front-end prototype. It uses sample information and does not yet include real user accounts, a database, payment processing, file storage, or secure client/admin permissions. Do not enter real client information or confidential business data.
+The Social Suite Client Portal is designed to provide a central space where clients can access project updates, track assigned tasks, review deliverables, view reports, and communicate with the team.
 
-## Run locally
+The goal is to make client collaboration more organised, transparent, and efficient.
 
-1. Download the project files.
-2. Open `index.html` in a modern web browser.
-3. Use the left navigation to explore the prototype sections.
+## Project Goals
 
-## Project files
+- Create separate admin and client experiences.
+- Allow administrators to manage client projects.
+- Enable clients to monitor project progress.
+- Organise tasks, deadlines, and deliverables.
+- Provide a central place for reports and important documents.
+- Support content review and approval workflows.
 
-- `index.html` - page structure and sample dashboard content.
-- `styles.css` - layout, colours, typography and responsive styling.
-- `app.js` - navigation and small interactive behaviours.
+## Planned Features
 
-## Planned development
+### Admin Dashboard
+- Add and manage clients.
+- Create and assign projects.
+- Create and monitor tasks.
+- Upload reports and project documents.
+- Manage content calendars.
+- Track invoices and payment records.
 
-1. Refine the user experience and confirm requirements.
-2. Add a secure backend and database.
-3. Implement authentication and role-based access control for agency staff and clients.
-4. Add project, task, content calendar, reporting and billing workflows.
-5. Add testing, deployment and documentation.
+### Client Dashboard
+- View assigned projects.
+- Track project progress.
+- Review tasks and deadlines.
+- Access reports and documents.
+- Review and approve content.
 
-## Brand direction
+## Technology
 
-Navy, white and ash; clean, professional and approachable.
+The project is being developed as a practical learning and business technology project.
+
+Planned technologies include:
+- HTML
+- CSS
+- JavaScript
+- GitHub
+
+Additional technologies for secure authentication, database management, and access control will be introduced as development progresses.
+
+## Development Status
+
+**Status: Early development**
+
+This repository is currently being used to build and document the project. Features listed above are project goals and are not necessarily implemented yet.
+
+## Security
+
+Client information will only be introduced after appropriate authentication, authorisation, and data protection measures have been implemented.
+
+## Project Owner
+
+The Social Suite
+
+GitHub: https://github.com/nancyodiboharry
